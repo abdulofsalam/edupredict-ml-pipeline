@@ -1,0 +1,5592 @@
+{
+  "demo": false,
+  "source": "User-supplied Student Performance Factors CSV (expected Kaggle source)",
+  "sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "sklearn_version": "1.8.0",
+  "seed": 42,
+  "folds": 5,
+  "train_rows": 5285,
+  "test_rows": 1322,
+  "features": [
+    "Hours_Studied",
+    "Attendance",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Physical_Activity",
+    "Parental_Involvement",
+    "Access_to_Resources",
+    "Extracurricular_Activities",
+    "Motivation_Level",
+    "Internet_Access",
+    "Teacher_Quality",
+    "School_Type",
+    "Peer_Influence",
+    "Parental_Education_Level",
+    "Distance_from_Home"
+  ],
+  "excluded": [
+    "Gender",
+    "Family_Income",
+    "Learning_Disabilities"
+  ],
+  "quality": {
+    "original_rows": 6607,
+    "usable_rows": 6607,
+    "missing_target_removed": 0,
+    "duplicates_removed": 0,
+    "missing_by_feature": {
+      "Hours_Studied": 0,
+      "Attendance": 0,
+      "Sleep_Hours": 0,
+      "Previous_Scores": 0,
+      "Tutoring_Sessions": 0,
+      "Physical_Activity": 0,
+      "Parental_Involvement": 0,
+      "Access_to_Resources": 0,
+      "Extracurricular_Activities": 0,
+      "Motivation_Level": 0,
+      "Internet_Access": 0,
+      "Teacher_Quality": 78,
+      "School_Type": 0,
+      "Peer_Influence": 0,
+      "Parental_Education_Level": 90,
+      "Distance_from_Home": 67
+    }
+  },
+  "best_model": "LinearRegression",
+  "best_params": {
+    "fit_intercept": true
+  },
+  "cv_rmse": 2.1422660241875073,
+  "metrics": {
+    "mae": 0.5958077442368955,
+    "mse": 3.439896469365515,
+    "rmse": 1.854695788900572,
+    "r2": 0.7566410447542711,
+    "baseline_rmse": 3.7610625756635034
+  },
+  "candidates": [
+    {
+      "model": "LinearRegression",
+      "params": {
+        "fit_intercept": true
+      },
+      "cv_rmse": 2.1422660241875073,
+      "cv_std": 0.1909511874346943,
+      "rank": 1
+    },
+    {
+      "model": "GradientBoostingRegressor",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 2,
+        "n_estimators": 120
+      },
+      "cv_rmse": 2.3084008471793167,
+      "cv_std": 0.19805620330308193,
+      "rank": 2
+    },
+    {
+      "model": "GradientBoostingRegressor",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 2,
+        "n_estimators": 60
+      },
+      "cv_rmse": 2.484536450519292,
+      "cv_std": 0.17848380343008544,
+      "rank": 3
+    },
+    {
+      "model": "GradientBoostingRegressor",
+      "params": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 120
+      },
+      "cv_rmse": 2.487529744993514,
+      "cv_std": 0.1811362129875976,
+      "rank": 4
+    },
+    {
+      "model": "RandomForestRegressor",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "n_estimators": 80
+      },
+      "cv_rmse": 2.498244867305645,
+      "cv_std": 0.1644480448715499,
+      "rank": 5
+    },
+    {
+      "model": "RandomForestRegressor",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "n_estimators": 40
+      },
+      "cv_rmse": 2.515454078156645,
+      "cv_std": 0.16596087616173774,
+      "rank": 6
+    },
+    {
+      "model": "RandomForestRegressor",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "n_estimators": 80
+      },
+      "cv_rmse": 2.650266170225522,
+      "cv_std": 0.16523094910517286,
+      "rank": 7
+    },
+    {
+      "model": "RandomForestRegressor",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "n_estimators": 40
+      },
+      "cv_rmse": 2.6520466237350946,
+      "cv_std": 0.16449017943337832,
+      "rank": 8
+    },
+    {
+      "model": "GradientBoostingRegressor",
+      "params": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 60
+      },
+      "cv_rmse": 2.709885556927014,
+      "cv_std": 0.1628135486679858,
+      "rank": 9
+    }
+  ],
+  "eda": {
+    "correlations": {
+      "Hours_Studied": 0.43651039852962276,
+      "Attendance": 0.5790000771931092,
+      "Sleep_Hours": -0.023253336222236146,
+      "Previous_Scores": 0.1729391082442321,
+      "Tutoring_Sessions": 0.15612190869045647,
+      "Physical_Activity": 0.03517337605081818
+    },
+    "histogram": {
+      "edges": [
+        56.0,
+        59.75,
+        63.5,
+        67.25,
+        71.0,
+        74.75,
+        78.5,
+        82.25,
+        86.0,
+        89.75,
+        93.5,
+        97.25,
+        101.0
+      ],
+      "counts": [
+        57,
+        713,
+        2120,
+        1544,
+        753,
+        54,
+        11,
+        5,
+        9,
+        4,
+        9,
+        6
+      ]
+    },
+    "motivation": [
+      {
+        "level": "High",
+        "mean": 67.6381135707411,
+        "count": 1039
+      },
+      {
+        "level": "Low",
+        "mean": 66.79653401797177,
+        "count": 1558
+      },
+      {
+        "level": "Medium",
+        "mean": 67.29427083333333,
+        "count": 2688
+      }
+    ],
+    "summary": {
+      "Hours_Studied": {
+        "count": 5285.0,
+        "mean": 19.967076632,
+        "std": 5.9932821232,
+        "min": 1.0,
+        "25%": 16.0,
+        "50%": 20.0,
+        "75%": 24.0,
+        "max": 43.0
+      },
+      "Attendance": {
+        "count": 5285.0,
+        "mean": 79.8736045412,
+        "std": 11.5191606155,
+        "min": 60.0,
+        "25%": 70.0,
+        "50%": 80.0,
+        "75%": 90.0,
+        "max": 100.0
+      },
+      "Sleep_Hours": {
+        "count": 5285.0,
+        "mean": 7.0244087039,
+        "std": 1.4582150847,
+        "min": 4.0,
+        "25%": 6.0,
+        "50%": 7.0,
+        "75%": 8.0,
+        "max": 10.0
+      },
+      "Previous_Scores": {
+        "count": 5285.0,
+        "mean": 75.0611163671,
+        "std": 14.4065369881,
+        "min": 50.0,
+        "25%": 63.0,
+        "50%": 75.0,
+        "75%": 88.0,
+        "max": 100.0
+      },
+      "Tutoring_Sessions": {
+        "count": 5285.0,
+        "mean": 1.4995269631,
+        "std": 1.2334635799,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 8.0
+      },
+      "Physical_Activity": {
+        "count": 5285.0,
+        "mean": 2.96859035,
+        "std": 1.0339419506,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 6.0
+      },
+      "Exam_Score": {
+        "count": 5285.0,
+        "mean": 67.2151371807,
+        "std": 3.9222281645,
+        "min": 56.0,
+        "25%": 65.0,
+        "50%": 67.0,
+        "75%": 69.0,
+        "max": 101.0
+      }
+    },
+    "target_range": [
+      55.0,
+      101.0
+    ]
+  },
+  "test_points": [
+    {
+      "actual": 65.0,
+      "predicted": 64.32369620194602
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.54768858874453
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.42025508917166
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.56222350666577
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.65454993445596
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.4230735098303
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.68840880342744
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.82852678751048
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.27627322828569
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.44127820648129
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.31467848692762
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.6993907701783
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.22840345539987
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.80518452745587
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.00069079984961
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.908908269714985
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.51999067124931
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.16376304760585
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.14394188355477
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.14439778634404
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.17237271354553
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.88717834754645
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.035633853019384
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.21541474633607
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.01097021068334
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.99212564666075
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.9817703422024
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.57240169140258
+    },
+    {
+      "actual": 89.0,
+      "predicted": 61.74877114695837
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.06197290082012
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.62807108022183
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.68411196264458
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.00609879598318
+    },
+    {
+      "actual": 55.0,
+      "predicted": 55.70021342810563
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.65860610803209
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.3955980393868
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.11486460522424
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.770080545852
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.56788917091053
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.41410559252245
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.62428745605851
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.8436923234913
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.59762167945134
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.6173632364911
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.27488976489795
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.57311644927086
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.783842650968275
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.4164072897823
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.78629344516334
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.78240881858557
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.81844753120499
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.74159758332063
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.935145879602665
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.03070654833643
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.57849850710986
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.55127847740765
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.732726575021196
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.72560211226887
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.63041478445992
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.97954149707094
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.67395660233231
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.58659295143711
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.11822604359085
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.2915438491905
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.03625626666337
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.4280709521635
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.17428575009285
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.50829452375457
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.57884016349969
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.25455935359082
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.307444619369186
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.87388113411451
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.10081165771933
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.27835592282939
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.45224037726446
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.9735153779416
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.31383944990931
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.18814729969704
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.741680157537246
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.74776820009214
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.7876837656902
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.78072811349836
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.65245123125189
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.28102201085343
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.0259902503955
+    },
+    {
+      "actual": 60.0,
+      "predicted": 59.13105133803011
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.26721176321128
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.18623656322907
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.44296549106141
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.29822862267436
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.05705805345448
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.57882453852899
+    },
+    {
+      "actual": 71.0,
+      "predicted": 72.04049790383715
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.71277308343554
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.13305888412471
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.32841474156587
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.83269553190435
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.03594256857791
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.22997206267257
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.52158231835205
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.45165586922244
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.98374925789838
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.40234221499371
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.76778618942012
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.99716953521853
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.66313765185407
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.87745101425497
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.4242917698896
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.56923916831778
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.12907810918931
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.504122981645835
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.257032555922336
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.37590175883358
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.6354243738836
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.9398515838527
+    },
+    {
+      "actual": 69.0,
+      "predicted": 67.82942358775513
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.89899143193405
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.62523909891466
+    },
+    {
+      "actual": 71.0,
+      "predicted": 69.95537163762168
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.76969824613009
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.54652666134909
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.89591462375927
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.34932464589293
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.311276945802405
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.47117749393153
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.69688949393634
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.700513323184914
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.37783237504105
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.79921071405836
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.65830576149474
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.64773699270361
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.78545909311275
+    },
+    {
+      "actual": 70.0,
+      "predicted": 71.21412146170232
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.9168628767016
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.633735854254844
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.92846821051086
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.80169629028575
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.76933681770708
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.08209508245824
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.1967136041864
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.82358256945227
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.49105173641381
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.50086096541835
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.00936035198593
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.08413766722487
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.784329174230464
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.87187678524589
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.77653258132464
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.81506551520383
+    },
+    {
+      "actual": 59.0,
+      "predicted": 59.15540093585438
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.10116745063515
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.35681478058201
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.32657883989539
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.54483976921559
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.40146700520458
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.2769318861181
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.8886440061463
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.34556608643231
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.80644070782678
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.85767952109717
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.04775729693544
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.9785383611325
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.725577916088945
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.79157798665614
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.314216304787436
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.48101481550286
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.50586053477667
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.51710006790361
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.11922328062577
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.17259719149423
+    },
+    {
+      "actual": 59.0,
+      "predicted": 59.11321663972722
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.39736981926967
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.3985311497987
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.63663110136935
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.28279394613848
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.5693686826029
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.95497468007656
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.92790877105221
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.17651208446287
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.43833420991648
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.82942625614292
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.7445827756299
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.4337207382176
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.27557026682673
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.49036728265943
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.25217796781125
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.399511693671585
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.80868033828511
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.70045007826612
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.68681706095356
+    },
+    {
+      "actual": 59.0,
+      "predicted": 60.09628276655135
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.13172496116792
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.40023058456737
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.931254036899794
+    },
+    {
+      "actual": 61.0,
+      "predicted": 62.399280678234184
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.72304000611055
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.89873369259179
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.30581142894856
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.55423652360261
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.58501565351776
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.54365889827825
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.73506821131761
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.37713146396891
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.61079110410654
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.16190965825116
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.90417473901812
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.09975947766642
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.97318071024705
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.05528732020767
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.0986811953075
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.77746983260492
+    },
+    {
+      "actual": 58.0,
+      "predicted": 58.28113376279245
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.53919031935692
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.0910752421583
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.89812008479797
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.00429481130337
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.35469826298828
+    },
+    {
+      "actual": 67.0,
+      "predicted": 65.86883392713125
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.80212425158453
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.66913871931804
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.80897592715375
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.5376484701467
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.72197816077586
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.19210532606282
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.20436858806508
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.19702639896933
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.74453065777139
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.76382730806449
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.32864321598879
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.63569719897721
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.61851017010936
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.09605844356881
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.05256470386807
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.1969512715664
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.35361973727598
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.05047623238127
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.3374227346457
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.37329616847802
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.8109758808125
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.83070218395972
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.87275887156776
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.98605822847262
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.51715954674896
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.77107752233303
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.29836984494016
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.01992373557489
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.14493205312247
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.3903238803841
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.6498755308287
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.16053567472302
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.75958840942978
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.90955079239751
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.08025052725478
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.24756498280576
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.55398385622459
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.05301978063987
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.8906587081181
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.84228234570328
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.27167134503395
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.74206842823901
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.70113456765483
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.12578205682173
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.997745426147084
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.60673582143507
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.83708673366586
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.27906565645702
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.75624157793958
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.72770881863927
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.56647628989666
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.32201825899054
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.55184243974497
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.35806799641045
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.51331287170947
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.6823824187092
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.92796255211474
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.94966528778677
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.01414976246893
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.61407110437038
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.7608801920257
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.89579170202967
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.30797569196953
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.08684760688267
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.44880571222429
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.48973111906739
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.10733913143781
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.16774379236846
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.94783045462922
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.42781948206261
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.74037774897405
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.53460500373791
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.78883278956962
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.09155920983925
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.91495743227554
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.88169577334472
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.37568397030535
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.17635441461378
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.28931827420355
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.4525233147367
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.61191371398913
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.91189652357903
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.1788027132534
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.36948774552806
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.8754235547589
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.69372345533452
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.06913383435567
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.80610033307657
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.75100870245308
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.72254862222272
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.38588421105703
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.17393929610088
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.8457010416619
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.47850952918256
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.79662932035293
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.50582360915008
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.98266802368656
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.0923045428415
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.21238330897583
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.18133824718149
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.48497634958922
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.69180071622597
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.1305880702454
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.67932882990884
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.01597752906838
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.74484978963878
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.81949277429413
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.16638487981383
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.37955244574955
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.2795801184345
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.43481618408629
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.93015168562492
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.77909208286529
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.3180457215231
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.98502811889881
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.85988696741082
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.0357171084594
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.26360083432213
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.75154179002253
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.09044627106532
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.21454067318521
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.4646738957774
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.1580219158811
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.36525721439286
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.83412647038419
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.14644068142806
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.19125248766227
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.56891113207158
+    },
+    {
+      "actual": 71.0,
+      "predicted": 72.16090080044266
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.85285573808389
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.512135481043245
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.65198825313901
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.02167204951806
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.64622467382884
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.95273524324011
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.95762498404963
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.61102383868871
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.53860350808392
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.66215622771259
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.0132896343138
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.220951937804784
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.3671655631809
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.05495352400439
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.38000176749826
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.91239870518692
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.70117568589933
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.82469593778966
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.65684921311971
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.90120175839938
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.44882118603427
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.66863341637145
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.24603774837257
+    },
+    {
+      "actual": 70.0,
+      "predicted": 71.2075749632394
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.19755562224991
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.59719070001454
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.31749839371341
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.20349852982412
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.64945851491983
+    },
+    {
+      "actual": 70.0,
+      "predicted": 71.77178728109591
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.36365060796601
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.86459802486027
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.7934713226409
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.78820552311572
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.97463833235408
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.8370701284991
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.09506201637662
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.66035669774368
+    },
+    {
+      "actual": 69.0,
+      "predicted": 67.7421302065564
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.50923460240709
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.1653206165482
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.72505412909451
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.54152126570219
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.87001318319809
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.45190404539935
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.7600173016473
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.09410428336558
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.3120963511561
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.11228660500855
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.02305273397126
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.26772812995641
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.47598119873216
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.97502271380516
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.49108483399895
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.60137298922117
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.36909620814377
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.21994637904743
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.3724809093231
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.5865810309291
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.45697708465853
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.97712411046675
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.08535567203481
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.92882553427687
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.53923910610875
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.6501561672109
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.5835806524484
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.2468370324202
+    },
+    {
+      "actual": 74.0,
+      "predicted": 75.44854345281465
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.35806334235633
+    },
+    {
+      "actual": 70.0,
+      "predicted": 71.31461145703913
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.48944752727841
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.3318856273387
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.30118362002878
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.08291958592274
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.09533809157229
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.02145328875591
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.327938607701185
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.85017717350485
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.75768211210615
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.96685350566592
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.3906231934721
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.60114018294706
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.33537368371557
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.50732986145887
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.84556734605286
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.27216475676657
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.14239393070262
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.56906744287429
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.02513317623148
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.01681259939839
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.15315318379758
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.16612104964032
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.93916260560422
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.13734245335593
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.72350060173014
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.97261952438937
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.35326406823592
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.94420590807671
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.2790915395465
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.6445272413819
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.75433422986616
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.7286913334169
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.31190878574982
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.1690090727734
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.950480514863635
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.35791523243588
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.72868478359598
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.13978144278596
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.49732364436387
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.71190044214202
+    },
+    {
+      "actual": 60.0,
+      "predicted": 59.973255551283614
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.27816284654173
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.7738871100003
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.52518428987207
+    },
+    {
+      "actual": 60.0,
+      "predicted": 59.510704139359966
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.5094314460072
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.8047853425356
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.1966094371528
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.2888816504914
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.89222391757422
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.7218563557943
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.270445596847445
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.85064673214266
+    },
+    {
+      "actual": 66.0,
+      "predicted": 64.94075573685535
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.85313601072977
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.58104384032156
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.77916089725255
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.93245664686116
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.10998859951417
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.8360668358058
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.19799261494627
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.05851569223667
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.10681094281676
+    },
+    {
+      "actual": 88.0,
+      "predicted": 68.34684378525077
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.87992339112374
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.69966086867254
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.28045679035816
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.7259494581532
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.38326048788717
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.844951610748616
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.90747077060155
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.35808272782602
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.84825756869578
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.19021087440322
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.93399588056977
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.82770438054699
+    },
+    {
+      "actual": 57.0,
+      "predicted": 58.36255984640789
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.70410939119262
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.61307346962973
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.32348040481723
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.20361731121673
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.36560943396795
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.83554973891307
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.34815600802395
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.29800984722853
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.25763792571844
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.34758884740026
+    },
+    {
+      "actual": 75.0,
+      "predicted": 73.7125526817634
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.75068952707225
+    },
+    {
+      "actual": 73.0,
+      "predicted": 74.696075311262
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.74609612628996
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.3704812202829
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.03807877518265
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.7388834639513
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.768197850691
+    },
+    {
+      "actual": 58.0,
+      "predicted": 60.12460686434862
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.22250929798248
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.05329083214033
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.60190720439871
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.63163120765449
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.57901150545554
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.99074088291667
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.889403441091815
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.52613374270452
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.14867305353548
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.24643583591816
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.07484359878252
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.37991897837138
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.959989518809714
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.84950592401016
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.061411736303725
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.92374793307768
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.46668075165419
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.03773476764694
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.97959347739579
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.70101838690242
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.05689279196669
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.35329834526118
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.78482607712446
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.53146667138148
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.32614382653234
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.220507875015684
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.08441719245724
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.98808455554128
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.44985326112322
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.5219446417783
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.132286042078654
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.71114314695583
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.31293741285238
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.00844782600744
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.18210108840131
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.77048520036917
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.51693987362383
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.71618016631476
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.58226282865937
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.70221738095356
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.86507529024253
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.77847527651015
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.86783336324743
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.06257602988045
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.9502147712252
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.05728562755209
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.43531450907365
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.89174543709277
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.15016091113377
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.481039387955235
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.62918245347221
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.39380596883593
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.69006232177341
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.74393271796131
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.1195876337035
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.2125322273465
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.32428573335537
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.95026628365928
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.78615819017321
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.84936825633733
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.98849574049565
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.59505725700438
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.5370565569023
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.8076157329528
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.48387945814396
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.79130558207751
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.82964633937908
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.01409198150976
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.93830199824686
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.09183033097989
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.85160891955208
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.89539855485609
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.80051855311724
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.21509465284831
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.87608764878011
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.45427139073047
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.35021391066616
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.99350427945018
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.748733135670825
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.33915664966386
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.79699512758651
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.75196083514134
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.58396579422124
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.10983487682128
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.29333847841224
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.17057317209287
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.4377502275646
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.56468954299592
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.35285094853843
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.62066242574046
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.59448459152149
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.105192919009966
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.8756892582061
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.59706208561511
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.27449970972701
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.89321141885085
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.79695672742781
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.55798293502728
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.49469538013678
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.61088451363914
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.58881567528624
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.28312459834156
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.61889531061904
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.79335394619437
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.38858555537716
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.501146350644504
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.54214138013084
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.42690975698474
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.42165045244813
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.50799777496127
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.71134319981773
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.20009833143475
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.515310525547264
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.327840397713
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.08013469175525
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.40309001651177
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.6639423396871
+    },
+    {
+      "actual": 71.0,
+      "predicted": 72.20138967909283
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.60203958172715
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.10453115184103
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.91099130269015
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.41704020012226
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.77294558525846
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.38451204208883
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.9961071824217
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.37725134514712
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.836504409208
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.19229523931277
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.28852781966987
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.55510981651932
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.18671754855549
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.82608607215398
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.67181526854894
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.49622285089923
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.12759725127746
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.2558055402765
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.11219475893492
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.52402752793732
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.46794434089946
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.31743380616648
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.58871208545573
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.894658917572166
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.62064237614644
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.86484023514593
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.43968533115651
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.68004425423558
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.10526802103257
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.2147110416018
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.3492347631647
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.71736850398658
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.08916558846802
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.98399823963034
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.6980943451435
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.45887273445811
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.69592432226177
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.28115779807854
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.80427315744492
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.95606883042052
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.09885729142462
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.89768858627794
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.31998610063408
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.49927031492075
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.86953238285719
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.26701647532125
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.63638739974296
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.78338188738616
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.02050856773793
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.67717568977636
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.02939991937065
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.15844521018381
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.06283802379316
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.46589833791248
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.8787194146989
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.62076150052387
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.03917389069159
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.29566452658578
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.83749114857719
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.29218226274507
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.30843384315908
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.92880855618421
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.0188965267506
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.73344386733336
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.79724238732034
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.39475953777853
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.383219281010156
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.9803933270929
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.16042667195477
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.65977660855532
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.7026501007375
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.76415781508916
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.77208842024783
+    },
+    {
+      "actual": 98.0,
+      "predicted": 70.72993778689796
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.57699036808941
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.03477316247123
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.12633725514236
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.75768067294567
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.40912516380645
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.47839270175253
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.95614682894497
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.6586969266976
+    },
+    {
+      "actual": 75.0,
+      "predicted": 75.59404300125996
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.95061999832657
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.48558786349162
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.288774902627665
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.77379587308545
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.32961160360516
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.12931707471564
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.8658882328444
+    },
+    {
+      "actual": 97.0,
+      "predicted": 72.27021046300712
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.44288862147478
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.77967609385479
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.12178069294714
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.3925297530339
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.54629209935744
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.21569485583103
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.15515934363223
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.19242778206248
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.03443880696429
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.22102754849219
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.90799603939472
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.42700608355173
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.648720475962904
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.1502327271851
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.62995522273596
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.31167271793875
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.861257289063886
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.92039740160264
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.11208328822387
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.58612170320671
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.24158268609075
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.58691345609378
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.08958582516927
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.73614962288228
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.26055433592411
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.21435733774378
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.98531127772351
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.41197525408718
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.10048364471365
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.71975762918422
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.86082544776386
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.09367421119792
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.0778028315556
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.03767792852528
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.89445488270016
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.86310087595109
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.7402062111885
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.81487914589279
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.008484410165906
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.62421464019442
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.60672315000096
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.65760862068414
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.80877224909487
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.16671182583754
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.52837994838814
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.69667595644457
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.6363831826223
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.79576649513942
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.21908767908474
+    },
+    {
+      "actual": 61.0,
+      "predicted": 62.077956392317354
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.71523253831458
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.92086232045422
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.01715396836632
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.05707439968155
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.57981630677082
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.21806446721347
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.48604903076358
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.27258174528869
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.72871299922751
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.32612934686524
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.8903767702336
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.1125682294453
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.20507508424478
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.65114602891641
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.77330576356943
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.848019134813
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.6835485583317
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.82635688144468
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.69253637858039
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.15939909402093
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.50203744301434
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.72439534617749
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.47032846978522
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.42791490651398
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.53777383855129
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.60174304220354
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.04143697721581
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.848820114497556
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.11761851032496
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.32571936787123
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.30521737350136
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.80549056145024
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.71381630023794
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.34117075179844
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.75920059587652
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.48663898009441
+    },
+    {
+      "actual": 75.0,
+      "predicted": 74.7392167515639
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.49966380383066
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.61799798854506
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.2733092259492
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.77060637451581
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.82357591730077
+    },
+    {
+      "actual": 57.0,
+      "predicted": 57.347948635963064
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.95453742600738
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.85866816085063
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.62794292208014
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.4133141057469
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.67701893641167
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.14285071347174
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.49926597449348
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.30677296080495
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.21764656518015
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.67107959831446
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.78854626727276
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.6347782861862
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.37928197543354
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.17780327022327
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.2179173064421
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.50585901912957
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.3019200128625
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.42573636274459
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.04697757402577
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.39958971836727
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.13017705328994
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.75494281558825
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.29805080326526
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.06119535907034
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.54395017810084
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.33560752088863
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.9066503701034
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.0463572578721
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.118247776011714
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.9212177057792
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.50496380162221
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.11182986687676
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.15095207887511
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.8832022423452
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.72220069466874
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.38934841054248
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.41805222820628
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.4148096052749
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.87584494840621
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.18107833998663
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.29361844286225
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.10306637371589
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.70390042757715
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.74737262079294
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.57576990624075
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.55981816138087
+    },
+    {
+      "actual": 70.0,
+      "predicted": 71.48529036958529
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.64382791158575
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.42458406532903
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.56684860148587
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.415211371322755
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.23037907330985
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.02482851623078
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.63084536157488
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.06711898974113
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.60149774231829
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.14327785509737
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.80820695432836
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.0400513958479
+    },
+    {
+      "actual": 66.0,
+      "predicted": 64.39866667064366
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.58056528830641
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.43239360033289
+    },
+    {
+      "actual": 59.0,
+      "predicted": 60.04576430005014
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.4172477902014
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.39501802658064
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.58326108484854
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.55601438578366
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.85326050904727
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.87865162204417
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.41176740813054
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.691610381024155
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.91722878942697
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.30733098492014
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.89468151455115
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.75322440597604
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.84886335543014
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.943543064390155
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.55569606809564
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.6510492009676
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.74746372254491
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.18643567879127
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.3126871604108
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.55251192960822
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.92218617611841
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.635733466034
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.12000999301178
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.679968158976386
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.9952626559179
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.55585604317652
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.76969184629316
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.43872736910465
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.02505746323949
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.42919399121438
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.70585790755881
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.47733067766212
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.19411248839556
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.97664192573746
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.21393802139866
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.2656570184196
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.10220766198238
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.76081983351658
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.39475205378864
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.71662778959485
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.66074916892492
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.5245705594363
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.68660914121683
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.02030512495206
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.12926233109945
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.78893911896421
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.04973318327916
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.28603136044561
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.3601958831436
+    },
+    {
+      "actual": 64.0,
+      "predicted": 65.07667873093737
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.38244835719738
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.75539766200254
+    },
+    {
+      "actual": 77.0,
+      "predicted": 76.40332978904532
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.27820303382222
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.3282957634641
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.19163675461944
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.72287954041576
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.74415271478344
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.04838905941213
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.42861234930774
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.8486768041315
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.72221119806719
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.73131365646067
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.15905552253608
+    },
+    {
+      "actual": 67.0,
+      "predicted": 65.8189647528249
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.31454735930278
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.09241522584807
+    },
+    {
+      "actual": 80.0,
+      "predicted": 64.76505597147097
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.7464150574853
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.28406940331537
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.16378715669039
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.13638880618065
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.19001623820654
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.58356406751281
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.80456632002344
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.55623202055362
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.64254837424794
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.88739372962215
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.86271620491749
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.58798974474645
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.51120259314071
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.90313383784947
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.09394229587984
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.51525055759333
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.17669763869357
+    },
+    {
+      "actual": 60.0,
+      "predicted": 61.873914662695995
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.99121132574102
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.98733863864007
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.27512354669952
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.9024030529212
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.67833549018692
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.3590156391941
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.22629858266052
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.18732845476156
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.46346747542289
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.4165388138061
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.82655124286497
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.70811661101033
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.95293722774169
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.25733259541
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.25127043136588
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.76878075099482
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.98084378980091
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.34816067500049
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.38101189735086
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.75420832928422
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.40369675803612
+    },
+    {
+      "actual": 62.0,
+      "predicted": 60.839572714562806
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.40753072549417
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.592055056933
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.41130060235515
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.29766857916681
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.70018504734481
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.11488646520706
+    },
+    {
+      "actual": 63.0,
+      "predicted": 65.15954928263932
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.3890880053716
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.13103174939036
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.18317351127871
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.46375945699816
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.79345509933324
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.99205863440699
+    },
+    {
+      "actual": 68.0,
+      "predicted": 66.99286871337993
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.33895991836178
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.41314656054476
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.54153039527777
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.70985882944417
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.83316803272481
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.7908538312661
+    },
+    {
+      "actual": 76.0,
+      "predicted": 76.01788996654489
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.51701133174329
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.01801692679474
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.48266014638095
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.22473681083999
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.83953985282389
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.11438185373423
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.48888238084913
+    },
+    {
+      "actual": 61.0,
+      "predicted": 62.195143635605646
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.66058735909344
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.84460184077403
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.52141785971286
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.27964810959757
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.73607882589675
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.97643086490046
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.08331173959298
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.55416641420341
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.36410490388678
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.76960179342542
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.65181998199522
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.72036648391948
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.24587534646808
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.66413724239494
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.91939935247693
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.44954135742017
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.30024419549689
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.44197276627587
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.14396338125978
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.16324363873811
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.60454605792367
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.2655256343288
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.66910614839149
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.80319877902051
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.38553845724871
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.66223749419073
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.60394247582573
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.866034542323
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.75311099222754
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.49484077856468
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.73181325511216
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.62269019441014
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.0596151600252
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.22319038691622
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.5178622912158
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.79993979070099
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.46813904443479
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.5658739604642
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.2572742135985
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.89653199837107
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.84142914521943
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.210328989632
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.65044971373113
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.41648247959583
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.14771643899772
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.79222052645522
+    },
+    {
+      "actual": 60.0,
+      "predicted": 60.73546445629529
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.20573105352126
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.50157921790336
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.40421251821803
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.15284174573068
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.90634988429775
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.549060930497326
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.1971002667474
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.66961832468594
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.52325323155189
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.02088082730634
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.53231603516662
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.05123697323765
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.89552257924713
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.64222679746132
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.10783319261503
+    },
+    {
+      "actual": 72.0,
+      "predicted": 70.93199161904057
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.412441961177
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.54753964683805
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.559124846019
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.93070715662758
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.24449298018439
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.9413271940349
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.38501250147992
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.55296914309393
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.01973386253734
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.03514920074996
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.683344474728
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.4345788046198
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.65104103749783
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.90742969439513
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.01149381068919
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.73401834778645
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.00679121464451
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.69781469027802
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.60820462886676
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.23715007848821
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.26760043072835
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.59625036931476
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.20856130069392
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.29486178332198
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.09976011951483
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.41654357861705
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.72753897548668
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.19430360650868
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.37590379323424
+    },
+    {
+      "actual": 66.0,
+      "predicted": 67.38832068919535
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.27826287526169
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.88836423529371
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.41214462851406
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.07208940778919
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.06618557960159
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.45149959970177
+    },
+    {
+      "actual": 58.0,
+      "predicted": 58.80311102049873
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.12718978006733
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.06881510361947
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.4427874289598
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.1393902854075
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.39743662031925
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.43967239410598
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.96876135457116
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.81218629441325
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.924613130888154
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.50335836396265
+    },
+    {
+      "actual": 87.0,
+      "predicted": 60.38050332959782
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.77029463897404
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.95557459555354
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.26356404017356
+    },
+    {
+      "actual": 74.0,
+      "predicted": 73.31265206241434
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.75142852195482
+    },
+    {
+      "actual": 71.0,
+      "predicted": 69.94643369845471
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.54584395683317
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.68884960514933
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.79164478174252
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.3822173550151
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.20604025694087
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.92252287368503
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.47779938058618
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.00794557370932
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.38229658238687
+    },
+    {
+      "actual": 59.0,
+      "predicted": 59.74131460696344
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.45676781726164
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.0630428475494
+    },
+    {
+      "actual": 93.0,
+      "predicted": 67.3266102767974
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.69239177219305
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.4831857513787
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.79095631960561
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.60328070312181
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.3805215735203
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.73061282121455
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.9500956613743
+    },
+    {
+      "actual": 63.0,
+      "predicted": 61.704503620109435
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.57410668861303
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.56993980271143
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.83256267094025
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.335401339289625
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.96300842405388
+    },
+    {
+      "actual": 61.0,
+      "predicted": 62.854740713640595
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.14725451622087
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.41115146152198
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.01563685118447
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.94046427177375
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.38396989970967
+    },
+    {
+      "actual": 68.0,
+      "predicted": 69.1783264315145
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.8980969235739
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.06946731998097
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.33739903505735
+    },
+    {
+      "actual": 62.0,
+      "predicted": 63.8302577455946
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.77976380400999
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.33320019402244
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.30421562951946
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.1436539009151
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.1970829230891
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.4300912134965
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.74114961725991
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.7122448956101
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.73061360814823
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.30353852578541
+    },
+    {
+      "actual": 74.0,
+      "predicted": 74.27990206882129
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.12847105110494
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.19331698335056
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.49095438153131
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.48687214241522
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.37096405939218
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.0424477238012
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.69721583987288
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.57054303818424
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.37291809396612
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.01343986894844
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.39132106873777
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.86846186234231
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.41477670049787
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.12182138947968
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.62936628267002
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.7352304356243
+    },
+    {
+      "actual": 66.0,
+      "predicted": 64.9727659253429
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.21177164418343
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.09520865427258
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.29059498975671
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.55483789169105
+    },
+    {
+      "actual": 68.0,
+      "predicted": 66.67903452658746
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.35971736631507
+    },
+    {
+      "actual": 71.0,
+      "predicted": 69.88996742770418
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.40334662913112
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.68865117990525
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.04106254392035
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.1594837275575
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.13670649790406
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.68237518276054
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.6943768388253
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.85131041816653
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.18483656689315
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.6351558147374
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.16858937840745
+    },
+    {
+      "actual": 72.0,
+      "predicted": 73.09480509938246
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.55041495443238
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.81415554496097
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.33925688652613
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.83026947743674
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.65001423053046
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.476806318721444
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.02659773326897
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.69366356769532
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.53995427605474
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.35620022087237
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.30319241125349
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.01467878816386
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.66522489314177
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.12121157016914
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.72222482028614
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.34167104283308
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.17299785245912
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.61461085046574
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.21922273565863
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.41328956449358
+    },
+    {
+      "actual": 62.0,
+      "predicted": 62.4402934103885
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.32365480611146
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.90046950448269
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.89015288064071
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.10130482567843
+    },
+    {
+      "actual": 67.0,
+      "predicted": 68.27797448505419
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.49163604181439
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.529485368017816
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.50447221972033
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.31117270640785
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.69747717823263
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.00046657867416
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.56629656464747
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.65550426513548
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.07394106882839
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.00757909949968
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.69934756851791
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.35797520444014
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.23815464361462
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.07193644466255
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.89096338190161
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.45582896687377
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.0917129966181
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.74488928641435
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.17112906646497
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.5473260062499
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.3940837974207
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.09537491303669
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.24130542058576
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.07654014538197
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.70698073031416
+    },
+    {
+      "actual": 73.0,
+      "predicted": 73.8886057379534
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.74076646076773
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.88023429129369
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.63168150700383
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.06039792572174
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.1235768560678
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.09933154829206
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.56178830834011
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.02280192921543
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.53660993786726
+    },
+    {
+      "actual": 70.0,
+      "predicted": 69.72323906807799
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.50321260611655
+    },
+    {
+      "actual": 62.0,
+      "predicted": 61.33588335023797
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.72280488927652
+    },
+    {
+      "actual": 73.0,
+      "predicted": 72.74597903898002
+    },
+    {
+      "actual": 71.0,
+      "predicted": 71.99439447517189
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.43625397614939
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.99937181098247
+    },
+    {
+      "actual": 69.0,
+      "predicted": 68.77154946634197
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.08271399824352
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.80239388463951
+    },
+    {
+      "actual": 65.0,
+      "predicted": 66.30475828553925
+    },
+    {
+      "actual": 63.0,
+      "predicted": 62.367305250384234
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.76266765222726
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.88663415357387
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.61938787701418
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.75758209114991
+    },
+    {
+      "actual": 67.0,
+      "predicted": 66.44989489028829
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.99892793892977
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.03695708279892
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.95441364021059
+    },
+    {
+      "actual": 69.0,
+      "predicted": 69.19574696425332
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.27850649215266
+    },
+    {
+      "actual": 69.0,
+      "predicted": 70.16583633702461
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.42714065808948
+    },
+    {
+      "actual": 66.0,
+      "predicted": 66.75609382127297
+    },
+    {
+      "actual": 61.0,
+      "predicted": 60.76847905061506
+    },
+    {
+      "actual": 71.0,
+      "predicted": 70.78185025698028
+    },
+    {
+      "actual": 64.0,
+      "predicted": 64.58775825081034
+    },
+    {
+      "actual": 64.0,
+      "predicted": 63.81079811976068
+    },
+    {
+      "actual": 71.0,
+      "predicted": 72.1225327853939
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.42060586717416
+    },
+    {
+      "actual": 61.0,
+      "predicted": 61.26050246561249
+    },
+    {
+      "actual": 68.0,
+      "predicted": 68.54852856549921
+    },
+    {
+      "actual": 63.0,
+      "predicted": 64.0705682714462
+    },
+    {
+      "actual": 65.0,
+      "predicted": 65.42842232260439
+    },
+    {
+      "actual": 68.0,
+      "predicted": 67.20222033637916
+    },
+    {
+      "actual": 65.0,
+      "predicted": 64.79051786765639
+    },
+    {
+      "actual": 70.0,
+      "predicted": 70.62829925639801
+    },
+    {
+      "actual": 67.0,
+      "predicted": 67.2732015984751
+    },
+    {
+      "actual": 69.0,
+      "predicted": 67.8889361506781
+    },
+    {
+      "actual": 72.0,
+      "predicted": 72.70510715629896
+    },
+    {
+      "actual": 66.0,
+      "predicted": 65.37120348835323
+    },
+    {
+      "actual": 63.0,
+      "predicted": 63.70892275629617
+    },
+    {
+      "actual": 72.0,
+      "predicted": 71.6270401434533
+    }
+  ]
+}

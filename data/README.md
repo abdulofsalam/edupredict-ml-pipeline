@@ -1,0 +1,1 @@
+Download StudentPerformanceFactors.csv from https://www.kaggle.com/datasets/lainguyn123/student-performance-factors and place here. Raw CSV is excluded from Git by default; check the dataset license before redistribution. Training does not require Kaggle credentials once downloaded.
